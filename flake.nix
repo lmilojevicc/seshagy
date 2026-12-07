@@ -24,14 +24,14 @@
       pkgs = import nixpkgs {
         inherit system;
       };
-      go_1_26_10 = pkgs.go_1_26.overrideAttrs {
-        version = "1.26.10";
+      go_1_26_11 = pkgs.go_1_26.overrideAttrs {
+        version = "1.26.11";
         src = pkgs.fetchurl {
-          url = "https://go.dev/dl/go1.26.10.src.tar.gz";
-          hash = "sha256-/WPog7ovK/ypPBZGsx6+9j4rHk0rMXyXidl2po2B828=";
+          url = "https://go.dev/dl/go1.26.11.src.tar.gz";
+          hash = "sha256-1EEBsP8n7SpMda1GwXucdDWSCeLrLKfJ32y0/baOGWk=";
         };
       };
-      buildGoModule = pkgs.buildGoModule.override {go = go_1_26_10;};
+      buildGoModule = pkgs.buildGoModule.override {go = go_1_26_11;};
       seshagy = pkgs.callPackage ./nix/package.nix {inherit buildGoModule version;};
     in {
       inherit seshagy;
