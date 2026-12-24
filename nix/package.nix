@@ -9,7 +9,7 @@ buildGoModule {
   inherit version;
 
   src = lib.cleanSource ../.;
-  vendorHash = "sha256-FJxoCNDESdT2u59HZzMHYsk1rUcsaQzKorL7HlPAopA=";
+  vendorHash = "sha256-NNhHBdMAJ7JhdXaPUQMtNSkI0CL9yGsWrSFqRIwA3kY=";
 
   subPackages = ["cmd/seshagy"];
   env.CGO_ENABLED = 0;
